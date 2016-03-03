@@ -12,7 +12,7 @@ config :eye_drops,
       id: :graphql_update_schema,
       name: "Update GraphQL Schema",
       cmd: "mix graphql.gen.schema",
-      paths: ["web/graph/*"] # path to graphql files
+      paths: ["web/graphql/*"] # path to graphql files
     }
   ]
 ```
