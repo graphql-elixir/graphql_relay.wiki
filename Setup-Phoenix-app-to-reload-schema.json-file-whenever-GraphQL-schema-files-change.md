@@ -27,8 +27,6 @@ defmodule Mix.Tasks.Graphql.Gen.Schema do
 
   use Mix.Task
 
-  require Logger
-
   @doc false
   def run(_args) do
     GraphQL.Relay.generate_schema_json!
