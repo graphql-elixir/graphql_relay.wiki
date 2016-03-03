@@ -1,6 +1,6 @@
 Add <a href="https://github.com/rkotze/eye_drops">eye_drops</a> as a dependency to your app.
 
-In your `config/dev.exs` add `eye_drops` it to your watchers list:
+In your `config/dev.exs` add `eye_drops` to your watchers list and add config for eye_drops:
 
 ```elixir
 watchers: [node: ["node_modules/brunch/bin/brunch", "watch", "--stdin"],
@@ -17,7 +17,7 @@ config :eye_drops,
   ]
 ```
 
-Create a lib/mix/tasks/graphql.gen.schema:
+Create lib/mix/tasks/graphql.gen.schema.ex file with the following contents:
 
 ```elixir
 defmodule Mix.Tasks.Graphql.Gen.Schema do
