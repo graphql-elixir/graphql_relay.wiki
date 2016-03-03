@@ -17,7 +17,7 @@ config :eye_drops,
   ]
 ```
 
-Create lib/mix/tasks/graphql.gen.schema.ex file with the following contents:
+Create `lib/mix/tasks/graphql.gen.schema.ex` file with the following contents:
 
 ```elixir
 defmodule Mix.Tasks.Graphql.Gen.Schema do
