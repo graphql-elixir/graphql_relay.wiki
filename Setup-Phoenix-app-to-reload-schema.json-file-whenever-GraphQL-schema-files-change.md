@@ -30,11 +30,7 @@ defmodule Mix.Tasks.Graphql.Gen.Schema do
   @doc false
   def run(_args) do
     GraphQL.Relay.generate_schema_json!
-
-    # Update js entrypoint to force brunch to recompile
-    # and load the new schema.
-    # Without this line updating the schema has no effect.
-    File.touch!("web/static/js/app.js")
+    System.cmd("brunch", ["build"])
   end
 end
 ```
